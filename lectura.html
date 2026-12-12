@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menesteres</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&family=Archivo:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a href="index.html" class="site-title">Menesteres</a>
+  <nav class="site-nav">
+    <a href="index.html">Archivo</a>
+    <a href="sobre-mi.html">seytroux</a>
+  </nav>
+</header>
+
+<main>
+  <article id="lectura" class="lectura"></article>
+</main>
+
+<div id="lightbox" class="lightbox">
+  <button id="lb-prev" class="lb-nav lb-prev" aria-label="Anterior">&#8249;</button>
+  <img id="lightbox-img" src="" alt="">
+  <button id="lb-next" class="lb-nav lb-next" aria-label="Siguiente">&#8250;</button>
+  <span id="lb-descripcion" class="lb-descripcion"></span>
+  <span id="lb-contador" class="lb-contador"></span>
+</div>
+
+<footer class="site-footer">
+  <p>© <span id="anio"></span> Menesteres. seytroux.</p>
+</footer>
+
+<script src="content.js"></script>
+<script src="visor.js"></script>
+<script src="lectura.js"></script>
+</body>
+</html>

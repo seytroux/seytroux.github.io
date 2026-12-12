@@ -241,9 +241,174 @@ a { color: inherit; text-decoration: none; }
   margin: 0 0 2.5rem;
 }
 
+/* Lectura (apuntes) */
+
+.lectura {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0 1.5rem 3rem;
+  text-align: left;
+  line-height: 1.75;
+}
+
+.lectura-titulo {
+  margin: 0 0 0.9rem;
+  font-size: 1.7rem;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.35;
+  text-align: center;
+}
+
+.lectura-meta {
+  margin: 0 0 4rem;
+  font-family: var(--sans);
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+  text-align: center;
+}
+
+.lectura p {
+  margin: 0 0 1.3rem;
+}
+
+.lectura-seccion {
+  margin: 4rem 0 2rem;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  color: var(--ink-soft);
+  text-align: center;
+}
+
+.cita {
+  margin: 2.4rem 0 2.4rem 1.5rem;
+  font-size: 0.95rem;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+.cita p {
+  margin: 0 0 1rem;
+}
+
+.cita-fuente {
+  margin-top: 0.2rem;
+  font-family: var(--sans);
+  font-size: 0.8rem;
+  font-style: normal;
+  color: var(--ink-soft);
+}
+
+.punto {
+  position: relative;
+  padding-left: 2.2rem;
+}
+
+.punto .num {
+  position: absolute;
+  left: 0;
+  top: 0.2em;
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  color: var(--ink-soft);
+}
+
+.figuras {
+  display: grid;
+  gap: 1.2rem 1rem;
+  align-items: stretch;
+  margin: 2.6rem 0;
+}
+
+.figuras.n-1 { grid-template-columns: 1fr; }
+.figuras.n-2 { grid-template-columns: 1fr 1fr; }
+.figuras.n-3 { grid-template-columns: repeat(3, 1fr); }
+
+.figuras figure {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  text-align: center;
+}
+
+.figuras img {
+  display: block;
+  width: 100%;
+  height: auto;
+  cursor: zoom-in;
+}
+
+.figuras .etiqueta {
+  display: block;
+  margin-bottom: 0.6rem;
+  font-style: italic;
+  font-size: 1rem;
+}
+
+.figuras figcaption {
+  margin-top: auto;
+  padding-top: 0.6rem;
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  line-height: 1.4;
+  color: var(--ink-soft);
+}
+
+.esquema {
+  margin: 2.6rem 0;
+  text-align: center;
+}
+
+.esquema svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+.esquema .esq-movil { display: none; }
+
+.esquema figcaption {
+  margin-top: 0.6rem;
+  font-family: var(--sans);
+  font-size: 0.78rem;
+  color: var(--ink-soft);
+}
+
+.esq-t { font-family: var(--serif); fill: var(--ink); }
+.esq-b { font-weight: 700; }
+.esq-i { font-style: italic; }
+.esq-oro { font-family: var(--serif); font-weight: 700; fill: #FFC000; }
+.esq-rojo { stroke: #C00000; fill: none; }
+.esq-rojo.punteada { stroke-dasharray: 4 3; }
+.esq-cuerpo { fill: #595959; stroke: #FFFFFF; stroke-width: 1; }
+
+@media (min-width: 820px) {
+  .esquema { margin-left: -4rem; margin-right: -4rem; }
+}
+
+.lectura-volver {
+  margin: 4rem 0 0;
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.lectura-volver a:hover { color: var(--accent); }
+
 /* Mobile */
 
 @media (max-width: 560px) {
+  .lectura { padding: 0 1.1rem 3rem; }
+  .lectura-titulo { font-size: 1.4rem; }
+  .cita { margin-left: 1rem; }
+  .figuras.n-3 { grid-template-columns: 1fr; }
+  .figuras.n-3 figure { max-width: 300px; margin: 0 auto; }
+  .esquema .esq-escritorio { display: none; }
+  .esquema .esq-movil { display: block; }
   .stream { padding: 0 1rem; }
   .obra-texto.poema { font-size: clamp(11.5px, 3.4vw, 0.9rem); }
   .obra-titulo { font-size: 1.05rem; }
