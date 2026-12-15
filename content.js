@@ -159,6 +159,15 @@ const obras = [
     imagen: null
   },
   {
+    id: "dicotomias",
+    fecha: "2026",
+    categoria: "poesia",
+    titulo: "Dicotomías",
+    resumen: "El horizonte se desvive por doblar sus fugas",
+    texto: "El horizonte se desvive por doblar sus fugas\n\nla rosa anhela ser obscura\n\ny el viento muere por quedarse quieto\n\nlos bordes quieren ser el centro\n\nel centro, en cambio, perspectiva\n\ny el fuego llora lágrimas tan frías\n\nla ira peca de cobardía\n\nel agua exige su entropía\n\ny yo no encuentro un fin que sea honesto",
+    imagen: null
+  },
+  {
     id: "la-ocupacion-del-hermano",
     fecha: "2026",
     categoria: "literatura",
