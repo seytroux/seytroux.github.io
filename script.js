@@ -76,10 +76,10 @@ function render(filtro) {
     }
 
     li.innerHTML = `
-      ${imagenes.length ? `<img class="obra-imagen" src="${imagenes[0].src}" alt="${obra.titulo}" loading="lazy">` : ""}
-      <button class="obra-cabecera" aria-expanded="false">
+      ${imagenes.length ? `<img class="obra-imagen" src="${imagenes[0].src}" alt="${obra.titulo || obra.resumen || ""}" loading="lazy">` : ""}
+      ${obra.titulo ? `<button class="obra-cabecera" aria-expanded="false">
         <span class="obra-titulo">${obra.titulo}</span>
-      </button>
+      </button>` : ""}
       <div class="obra-detalle"></div>
     `;
 
@@ -88,7 +88,12 @@ function render(filtro) {
     const imagenEl = li.querySelector(".obra-imagen");
 
     if (imagenEl) {
-      imagenEl.addEventListener("click", () => abrirLightbox(imagenes, obra.titulo));
+      imagenEl.addEventListener("click", () => abrirLightbox(imagenes, obra.titulo || obra.resumen || ""));
+    }
+
+    if (!obra.titulo) {
+      stream.appendChild(li);
+      return;
     }
 
     if (obra.estado) {

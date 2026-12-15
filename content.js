@@ -171,10 +171,12 @@ const obras = [
     id: "plantas-arquitectonicas",
     fecha: "2026",
     categoria: "arquitectura",
-    titulo: "plantas arquitectónicas",
-    resumen: "animación de plantas a una misma escala",
+    titulo: "",
+    resumen: "pasado a escala",
     texto: null,
-    imagen: "images/plantas_arquitectonicas.gif"
+    imagenes: [
+      { src: "images/plantas_arquitectonicas.gif", descripcion: "pasado a escala" }
+    ]
   },
   {
     id: "la-ocupacion-del-hermano",
